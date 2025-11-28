@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  --bg-void: #050505;
+  --text-stark: #ffffff;
+  --text-muted: #888888;
+  --border-subtle: #333333;
+  --accent-glow: rgba(255, 255, 255, 0.1);
+}
+
+body {
+  background-color: var(--bg-void);
+  color: var(--text-stark);
+  font-family: 'Space Mono', monospace;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-void);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-subtle);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Utilities */
+.noir-border {
+  border: 1px solid var(--border-subtle);
+}
+
+.noir-border-b {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.noir-border-r {
+  border-right: 1px solid var(--border-subtle);
+}
+
+.text-tracking-wide {
+  letter-spacing: 0.1em;
+}
+
+/* Hover Effects */
+.hover-invert {
+  transition: all 0.2s ease;
+}
+
+.hover-invert:hover {
+  background-color: var(--text-stark);
+  color: var(--bg-void);
+}
+
+/* Image Grayscale */
+.img-noir {
+  filter: grayscale(100%) contrast(1.1);
+  transition: filter 0.4s ease;
+}
+
+.img-noir:hover {
+  filter: grayscale(0%) contrast(1);
+}
+
+/* Selection */
+::selection {
+  background: var(--text-stark);
+  color: var(--bg-void);
+}
